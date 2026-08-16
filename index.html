@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramanujan Academy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f6f8;
+    color:#171717;
+    padding-bottom:80px;
+}
+
+.header{
+    background:linear-gradient(135deg,#ff3d3d,#ff7a00);
+    color:white;
+    padding:25px 20px 30px;
+    border-radius:0 0 25px 25px;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:800;
+}
+
+.tagline{
+    opacity:.9;
+    font-size:13px;
+    margin-top:4px;
+}
+
+.search{
+    margin-top:22px;
+    background:white;
+    border-radius:12px;
+    padding:13px 15px;
+    color:#777;
+}
+
+.container{
+    padding:18px;
+}
+
+.section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 0 12px;
+}
+
+.section-title h2{
+    font-size:20px;
+}
+
+.section-title span{
+    color:#ff4b2b;
+    font-size:13px;
+}
+
+.hero{
+    background:#171717;
+    color:white;
+    border-radius:18px;
+    padding:20px;
+    margin-top:18px;
+}
+
+.hero h2{
+    font-size:23px;
+    margin-bottom:8px;
+}
+
+.hero p{
+    color:#ccc;
+    font-size:13px;
+    line-height:1.5;
+}
+
+.btn{
+    border:none;
+    background:#ff5722;
+    color:white;
+    padding:11px 17px;
+    border-radius:9px;
+    margin-top:14px;
+    font-weight:bold;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+}
+
+.card{
+    background:white;
+    padding:17px;
+    border-radius:15px;
+    box-shadow:0 3px 12px rgba(0,0,0,.06);
+}
+
+.icon{
+    font-size:27px;
+    margin-bottom:10px;
+}
+
+.card h3{
+    font-size:16px;
+}
+
+.card p{
+    font-size:12px;
+    color:#777;
+    margin-top:5px;
+}
+
+.course{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    margin-bottom:12px;
+    display:flex;
+    gap:13px;
+    align-items:center;
+}
+
+.course-icon{
+    width:55px;
+    height:55px;
+    border-radius:12px;
+    background:#fff0eb;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+}
+
+.course-info{
+    flex:1;
+}
+
+.course-info h3{
+    font-size:15px;
+}
+
+.course-info p{
+    color:#777;
+    font-size:12px;
+    margin-top:5px;
+}
+
+.price{
+    font-weight:bold;
+    color:#ff4b2b;
+}
+
+.bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    height:70px;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    box-shadow:0 -3px 15px rgba(0,0,0,.08);
+    z-index:10;
+}
+
+.nav-item{
+    text-align:center;
+    font-size:11px;
+    color:#777;
+    cursor:pointer;
+}
+
+.nav-item div{
+    font-size:21px;
+    margin-bottom:3px;
+}
+
+.nav-item.active{
+    color:#ff4b2b;
+    font-weight:bold;
+}
+
+.page{
+    display:none;
+}
+
+.page.active{
+    display:block;
+}
+
+.profile{
+    background:white;
+    padding:20px;
+    border-radius:18px;
+    text-align:center;
+}
+
+.avatar{
+    width:75px;
+    height:75px;
+    background:#ff5722;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    font-size:30px;
+    font-weight:bold;
+}
+
+@media(min-width:700px){
+    .container{
+        max-width:850px;
+        margin:auto;
+    }
+
+    .header{
+        padding-left:calc((100% - 810px)/2);
+        padding-right:calc((100% - 810px)/2);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div id="home" class="page active">
+
+<header class="header">
+    <div class="logo">RAMANUJAN</div>
+    <div class="tagline">Learn • Practice • Achieve</div>
+
+    <div class="search">
+        🔍 Search courses, classes & tests
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="hero">
+        <h2>Crack Your Next Goal 🚀</h2>
+        <p>
+            Classes 9–12 ke liye Maths, Science aur competitive
+            exam preparation — ek hi platform par.
+        </p>
+        <button class="btn" onclick="showPage('courses')">
+            Explore Courses
+        </button>
+    </div>
+
+    <div class="section-title">
+        <h2>What are you preparing for?</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📐</div>
+            <h3>Class 9–10</h3>
+            <p>Maths + Science</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Class 11–12</h3>
+            <p>PCM / PCB</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>JEE</h3>
+            <p>Foundation & Preparation</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📝</div>
+            <h3>Board Exams</h3>
+            <p>CBSE + BSEB</p>
+        </div>
+
+    </div>
+
+    <div class="section-title">
+        <h2>Popular Courses</h2>
+        <span onclick="showPage('courses')">View all →</span>
+    </div>
+
+    <div class="course">
+        <div class="course-icon">📐</div>
+        <div class="course-info">
+            <h3>Class 12 Maths</h3>
+            <p>Complete syllabus + Tests</p>
+        </div>
+        <div class="price">₹999</div>
+    </div>
+
+    <div class="course">
+        <div class="course-icon">🔬</div>
+        <div class="course-info">
+            <h3>Class 12 Science</h3>
+            <p>Physics + Chemistry</p>
+        </div>
+        <div class="price">₹1499</div>
+    </div>
+
+</div>
+</
